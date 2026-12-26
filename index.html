@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DM screen</title>
+</head>
+<body>
+    <h1 style="text-align: center;">DM Screen</h1>
+
+    <div class="info">
+        <p> Info </p>
+    </div>
+
+    <br><br>
+    
+    <input type="file" id="cargar" accept=".json">
+    <div id="enemigos"></div>
+
+    <template id="plantilla-enemigo">
+        <div class="enemy">
+            <div class="enemy-info">
+                <h2 class="nombre" contenteditable="true"></h2>
+                <p class="descripcion" contenteditable="true"></p>
+                <div class="ataques"></div>
+            </div>
+            <div class="stats">
+                <h2>Stats</h2>
+                <p>Health:
+                    <span class="salud" contenteditable="true"></span> /
+                    <span class="salud-max" contenteditable="true"></span>
+                </p>
+                <div class="stats-edit">
+                    <input type="number" class="cantidad" min="0" placeholder="Puntos">
+                    <button class="danar">Daño</button>
+                    <button class="curar">Curar</button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template id="plantilla-ataque">
+        <div class="enemy-attack">
+            <p><strong class="ataque-nombre" contenteditable="true"></strong></p>
+            <p class="ataque-detalle" contenteditable="true"></p>
+            <p class="limite">
+                Usos: <span class="quedan"></span> / <span class="total"></span>
+                <button class="usar">Usar</button>
+                <button class="recargar">Recargar</button>
+            </p>
+        </div>
+    </template>
+
+    <script src="sistem.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+body {
+    background-color: rgb(17, 17, 17);
+    font-family: Times New Roman, Times, serif;
+    color:antiquewhite;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: lightblue;
+  color: black;
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+  box-sizing: border-box;
+}
+
+.info > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.enemy {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.enemy > * {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.enemy-info,.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: rgb(151, 2, 2);
+  color: #f5f5f5;
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+}
+
+.enemy-attack {
+  padding: 12px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.28);
+  min-height: 64px;
+  background-color:rgb(48, 48, 48);
+  color: #f5f5f5;
+}
+
+.stats {
+  background-color: rgb(2, 2, 151);
+}
+
+.enemy-info h2 {
+    text-align:center;
+    color:rgb(187, 201, 1);  
+}
+.stats h2 {
+    text-align:center;
+    color:antiquewhite;  
+}
+
+.stats-edit {
+  padding: 12px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.28);
+  min-height: 64px;
+  background-color:rgb(175, 184, 53);
+  color: #000000;
+}
+
+#enemigos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.enemy-attack p { margin: 4px 0; }
+
+.stats-edit input { width: 6em; font: inherit; }
+.stats-edit button, .enemy-attack button { font: inherit; cursor: pointer; }
+
+.muerto { opacity: 0.45; }
